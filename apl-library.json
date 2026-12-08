@@ -1,0 +1,20 @@
+{
+  "name": "dash_dashkit",
+  "package": "dash-dashkit",
+  "version": "1.0.0",
+  "title": "مكتبة dash_dashkit للغة APL",
+  "description": "مكتبة dashkit للغة APL. كلمات عربية للغة APL تلف حزمة dashkit.",
+  "entry": "dash_dashkit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dash-dashkit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dash_dashkit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dash_dashkit"
+}
